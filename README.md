@@ -1,7 +1,6 @@
 # Hi, I'm Daniel Cera 👋
 
-**Full-Stack & AI Systems Engineer** with 3+ years of experience building and deploying high-performance web applications, REST APIs, and machine learning backends. Currently evaluating and debugging Python and backend code for LLM training at **Alignerr**, and finishing my B.S. in Systems & Computer Engineering at **Universidad del Norte** (Distinguished Student, 4.01/5.0 GPA).
-
+**Full-Stack & AI Systems Engineer** with 3+ years of experience building and deploying high-performance web applications, REST APIs, and machine learning backends. Currently evaluating and debugging Python and backend code for LLM training at **Alignerr**, and finishing my B.S. in Systems & Computer Engineering at **Universidad del Norte**.
 - 🔭 **Currently:** Building full-stack AI/ML systems and evaluating LLM code quality @ Alignerr
 - 🎓 **Credentials:** Tokyo GCI World AI Program (The University of Tokyo — Matsuo-Iwasawa Lab)
 - 🌍 **Location & Languages:** Barranquilla, Colombia (UTC-5 · US timezones) · English (C1) & Spanish (Native)
